@@ -1,0 +1,17 @@
+.caption1{
+    background-color: rgb(0, 238, 255) ;
+}
+.th1{
+    background-color: yellow;
+}
+.td2{
+    color: white;
+    background-color: red;
+}
+.td3{
+    color: white;
+    background-color: rgb(97, 161, 0);
+}
+.border1{
+    border-collapse: separate;
+}
